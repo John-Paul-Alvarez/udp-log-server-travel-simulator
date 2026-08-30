@@ -1,0 +1,10 @@
+logserver
+travel
+logFile
+*.o
+*.out
+*.exe
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
